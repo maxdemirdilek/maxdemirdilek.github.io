@@ -12,6 +12,9 @@ I am currently working on Grothendieck–Verdier categories. These are monoidal 
 
 <summary><h6 style="display:inline"><span class="font-weight-bold">Publications and Preprints</span></h6></summary>
 <ul>
+  <li> <a href="https://arxiv.org/abs/2611.34596">
+  <ins>Higher rewriting for strong linearly distributive coherence.</ins></a> With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>. Preprint. Submitted.
+</li>
   <li> <a href="https://arxiv.org/abs/2605.03113">
   <ins>Linearly distributive coherence in the absence of units.</ins></a> With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>. Preprint. Submitted.
 </li>
