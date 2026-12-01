@@ -7,10 +7,12 @@ nav_order: 4
 #display_categories: [work, fun]
 horizontal: false
 ---
+
 Files for the paper <a href="https://arxiv.org/abs/2503.13325">Surface Diagrams for Frobenius Algebras and Frobenius-Schur Indicators in Grothendieck-Verdier Categories</a>.
 <br>
 <br>
 Some files for the proof assistant homotopy.io:
+
 <ul>
 <li> The signature of <a href="/assets/pdf/Monoidal_categories.hom" download="Monoidal_categories.hom">monoidal categories</a>.</li>
 <li> The signature of <a href="/assets/pdf/Lax_monoidal_functors.hom" download="Lax_monoidal_functors.hom">lax monoidal functors</a>.</li>
