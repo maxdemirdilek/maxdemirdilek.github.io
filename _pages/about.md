@@ -41,7 +41,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
   <tbody>
     <tr>
       <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0;">
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0; font-weight: normal;">
         Address:
       </th>
       <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
@@ -53,7 +53,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
     </tr>
     <tr>
       <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0;">
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0; font-weight: normal;">
         Room:
       </th>
       <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
@@ -62,7 +62,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
     </tr>
     <tr>
       <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 0.5rem 0;">
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 0.5rem 0; font-weight: normal;">
         Email:
       </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
@@ -94,13 +94,13 @@ My mathematical research interests are in algebra, quantum topology and in appli
 <div class="publications" style="padding-left: 1.5rem;">
   <div class="row">
     <div class="col-sm-10">
-      My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible distributors as shift monoidal categories up to Frobenius linearly distributive equivalence.
+      My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible dualizing objects.
     </div>
   </div>
   <hr>
   <div class="row">
     <div class="col-sm-10">
-      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories, Hopf monads, Hopf algebroids, Hopf adjunctions, and Frobenius–Schur indicators for pivotal Grothendieck–Verdier categories.
+      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories.
     </div>
   </div>
 </div>
@@ -112,7 +112,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
 
 <div class="publications" style="padding-left: 1.5rem;">
   <div class="row">
-    <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and tilting theory at the University of Hamburg.
+    <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and tilting modules.
 </div>
 </div>
 <hr>
