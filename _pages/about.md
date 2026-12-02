@@ -68,6 +68,8 @@ _styles: |
   </tbody>
 </table>
 
+<br>
+
 <h5><span class="font-weight-bold">About me</span></h5>
 <hr>
 
