@@ -149,12 +149,27 @@
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
-      {% if entry.arxiv %}
-        <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
-      {% endif %}
-      {% if entry.bibtex_show %}
-        <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
-      {% endif %}
+      {% assign has_link = false %}
+{% if entry.doi %}
+  {% assign doi_url = entry.doi %}
+  {% unless entry.doi contains '://' %}
+    {% assign doi_url = entry.doi | prepend: 'https://doi.org/' %}
+  {% endunless %}
+  {% assign doi_label = entry.doi
+    | remove_first: 'https://doi.org/'
+    | remove_first: 'http://dx.doi.org/' %}
+  <a href="{{ doi_url }}">doi:{{ doi_label }}</a>
+  {% assign has_link = true %}
+{% endif %}
+{% if entry.arxiv %}
+  {% if has_link %} | {% endif %}
+  <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
+  {% assign has_link = true %}
+{% endif %}
+{% if entry.bibtex_show %}
+  {% if has_link %} | {% endif %}
+  <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+{% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
           <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
