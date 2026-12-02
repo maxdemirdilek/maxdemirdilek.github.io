@@ -105,6 +105,8 @@ My mathematical research interests are in algebra, quantum topology and in appli
   </div>
 </div>
 
+<br>
+
 <h5><span class="font-weight-bold">Miscellaneous notes</span></h5>
 <hr>
 
