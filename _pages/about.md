@@ -27,6 +27,10 @@ _styles: |
   .post article a:hover {
     border-bottom-style: solid;
   }
+
+  .navbar-brand {
+    font-weight: bold;
+  }
 ---
 
 I am a PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Center 1624</ins>](https://www.sfb1624.uni-hamburg.de).
