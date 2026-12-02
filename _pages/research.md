@@ -9,10 +9,6 @@ nav_order: 4
 horizontal: false
 ---
 
-I’m studying Grothendieck--Verdier categories: monoidal categories with a duality more general than rigidity, arising from representations of vertex operator algebras.
-<br>
-My research contributions include developing a three-dimensional diagrammatic calculus for Frobenius algebras and Frobenius--Schur indicators in Grothendieck--Verdier categories. Additionally, I introduced Grothendieck--Verdier functors, used them to prove a lifting theorem, and established coherence theorems for categories with two tensor products, as well as for Frobenius functors between them.
-
 <summary><h6 style="display:inline"><span class="font-weight-bold">Publications and Preprints</span></h6></summary>
 <ul>
   <li> <a href="https://arxiv.org/abs/2611.34596">
