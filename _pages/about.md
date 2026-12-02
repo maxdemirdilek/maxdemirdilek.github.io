@@ -31,6 +31,22 @@ _styles: |
   .navbar-brand {
     font-weight: bold;
   }
+
+ .about-profile-image {
+    float: right;
+    width: 30%;
+    height: auto;
+    margin: 0 0 1rem 1.5rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .about-profile-image {
+      float: none;
+      display: block;
+      width: 100%;
+      margin: 0 0 1.5rem;
+    }
+  }  
 ---
 
 <table class="table table-borderless w-auto no-table-hover" style="border-collapse: collapse;">
@@ -68,7 +84,7 @@ _styles: |
   </tbody>
 </table>
 
-<br>
+<img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Profile photo" class="img-fluid z-depth-1 rounded about-profile-image">
 
 <h5><span class="font-weight-bold">About me</span></h5>
 <hr>
