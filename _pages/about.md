@@ -33,15 +33,19 @@ I am a PhD student in mathematics at the University of Hamburg, supervised by [<
 
 My mathematical research interests are in algebra, quantum topology and in applications of higher category theory to representation theory.
 
-<h5><span class="font-weight-bold">Contact</span></h5>
-<hr>
+<div class="d-flex flex-wrap" style="gap: 2rem;">
+  <div style="border-right: 1px solid var(--global-divider-color); padding-right: 2rem;">
+    Universität Hamburg<br>
+    Fachbereich Mathematik<br>
+    Bundesstraße 55<br>
+    20146 Hamburg
+  </div>
 
-Universität Hamburg\
-Fachbereich Mathematik\
-Bundesstrasse 55\
-D-20146 Hamburg\
-Raum 335\
-max (dot) demirdilek (at) uni-hamburg.de
+  <div>
+    Geomatikum 334<br>
+    max (at) demirdilek (dot) uni-hamburg.de
+  </div>
+</div>
 
 <br>
 
