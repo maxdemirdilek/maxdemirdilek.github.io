@@ -67,9 +67,9 @@
   {%- endfor -%}
 {% endcapture %}
 
-{% if coauthor_count > 0 %}
-  <div class="author">(With {{ coauthors | strip }})</div>
-{% endif %}
+      {% if coauthor_count > 0 %}
+        <div class="author">(With {{ coauthors | strip }})</div>
+      {% endif %}
     </div>
 
     <!-- Journal/Book title and date -->
