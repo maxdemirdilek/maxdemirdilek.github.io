@@ -4,7 +4,6 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Max
-middle_name:
 last_name: Demirdilek
 description: My personal academic website.
 keywords: Max Demirdilek, mathematics, medicine, category theory, quantum topology, Grothendieck-Verdier categories, Frobenius algebras, polytopes # add your own keywords or leave empty
