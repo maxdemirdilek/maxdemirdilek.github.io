@@ -92,15 +92,18 @@
       {%- assign coauthor_count = coauthor_links | size -%}
       {%- if coauthor_count > 0 -%}
         <span class="author">
-          (With
-          {%- for coauthor in coauthor_links -%}
-            {%- if forloop.length > 1 -%}
-              {%- if forloop.last -%}and {% elsif forloop.first == false %}, {% else %}  {% endif -%}
-            {%- endif -%}
-            {{ coauthor }}
-          {%- endfor -%}
-          )
-        </span>
+  (With&nbsp;
+  {%- for coauthor in coauthor_links -%}
+    {%- if forloop.length > 1 -%}
+      {%- if forloop.last -%}
+        {%- if forloop.length > 2 -%},&nbsp;{% else %}&nbsp;{% endif -%}and&nbsp;
+      {%- elsif forloop.first == false -%}
+        ,&nbsp;
+      {%- endif -%}
+    {%- endif -%}
+    {{ coauthor }}
+  {%- endfor -%})
+</span>
       {%- endif -%}
     </div>
 
