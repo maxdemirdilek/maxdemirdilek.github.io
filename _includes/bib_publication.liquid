@@ -169,20 +169,21 @@
         <a class="bibtex">BibTeX</a>
       {% endif %}
       {% if entry.supplemental_page %}
-  <div class="supplemental-links">
-    See also the
-    <a href="{{ entry.supplemental_page | relative_url }}">additional STL and HOM files</a>
-    {% if entry.addendum %}
-      and the
-      <a href="{{ entry.addendum | relative_url }}">addendum</a>
-    {% endif %}.
-    {% if entry.summary_url %}
-      Here is a
-      <a href="{{ entry.summary_url }}">popular science summary</a>
-      of some of the paper.
-    {% endif %}
-  </div>
-{% endif %}  
+        <div class="supplemental-links">
+          See also the
+          <a href="{{ entry.supplemental_page | relative_url }}">additional STL and HOM files</a>
+          {% if entry.addendum %}
+            and the
+            <a href="{{ entry.addendum | relative_url }}">addendum</a>
+          {% endif -%}
+          .
+          {% if entry.summary_url %}
+            Here is a
+            <a href="{{ entry.summary_url }}">popular science summary</a>
+            of some of the paper.
+          {% endif %}
+        </div>
+      {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
           <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
