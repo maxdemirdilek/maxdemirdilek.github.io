@@ -34,6 +34,7 @@ I am a PhD student in mathematics at the University of Hamburg, supervised by [<
 My mathematical research interests are in algebra, quantum topology and in applications of higher category theory to representation theory.
 
 <h5><span class="font-weight-bold">Contact</span></h5>
+<hr>
 
 Universität Hamburg\
 Fachbereich Mathematik\
