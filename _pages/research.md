@@ -11,9 +11,9 @@ horizontal: false
 
 <summary><h6 style="display:inline"><span class="font-weight-bold">Publications and Preprints</span></h6></summary>
 <ul>
-  <li> **Higher rewriting for strong linearly distributive coherence** (With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>)
+  <li> <strong>Higher rewriting for strong linearly distributive coherence</strong>strong> (With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>)
   <br> 
-  Preprint. Submitted.
+  <span class="muted">Preprint. Submitted.</span>
   <br>
   <a href="https://arxiv.org/abs/2611.34596">
   <ins>arXiv:2611.34596</ins></a>
