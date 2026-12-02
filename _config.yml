@@ -47,6 +47,10 @@ scholar:
   bibliography: papers.bib
   bibliography_template: bib
 
+filtered_bibtex_keywords:
+  - bibtex_show
+  - publication_type
+
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
