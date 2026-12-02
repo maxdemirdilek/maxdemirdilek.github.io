@@ -46,31 +46,61 @@
 
   <!-- Entry bib key -->
   <div id="{{entry.key}}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
-    <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
-    <!-- Author -->
-    <div class="author">
-      {% capture coauthors %}
-  {%- assign coauthor_count = 0 -%}
-  {%- for author in entry.author_array -%}
-    {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
-    {%- assign author_is_self = false -%}
-    {%- if site.scholar.last_name contains author_last_name and site.scholar.first_name contains author.first -%}
-      {%- assign author_is_self = true -%}
-    {%- endif -%}
+    <div class="title-with-coauthors">
+  <span class="title">{{ entry.title }}</span>
 
-    {%- unless author_is_self -%}
-      {%- if coauthor_count > 0 -%}, {% endif -%}
-      {{- author.first }} {{ author.last -}}
-      {%- assign coauthor_count = coauthor_count | plus: 1 -%}
-    {%- endunless -%}
-  {%- endfor -%}
-{% endcapture %}
+  {%- capture coauthors -%}
+    {%- assign coauthor_count = 0 -%}
+    {%- assign coauthor_links = '' | split: '' -%}
 
-      {% if coauthor_count > 0 %}
-        <div class="author">(With {{ coauthors | strip }})</div>
-      {% endif %}
-    </div>
+    {%- for author in entry.author_array -%}
+      {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+      {%- assign author_is_self = false -%}
+
+      {%- if site.scholar.last_name contains author_last_name
+        and site.scholar.first_name contains author.first
+      -%}
+        {%- assign author_is_self = true -%}
+      {%- endif -%}
+
+      {%- unless author_is_self -%}
+        {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+        {%- capture coauthor_name -%}
+          {%- if site.data.coauthors[clean_last_name] -%}
+            {%- assign coauthor_url = null -%}
+            {%- for coauthor in site.data.coauthors[clean_last_name] -%}
+              {%- if coauthor.firstname contains author.first -%}
+                {%- assign coauthor_url = coauthor.url -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if coauthor_url -%}
+              <a href="{{ coauthor_url }}">{{ author.first }} {{ author.last }}</a>
+            {%- else -%}
+              {{ author.first }} {{ author.last }}
+            {%- endif -%}
+          {%- else -%}
+            {{ author.first }} {{ author.last }}
+          {%- endif -%}
+        {%- endcapture -%}
+
+        {%- assign coauthor_links = coauthor_links | push: coauthor_name -%}
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+
+  {%- assign coauthor_count = coauthor_links | size -%}
+  {%- if coauthor_count > 0 -%}
+    <span class="author"> (With
+      {%- for coauthor in coauthor_links -%}
+        {%- if forloop.length > 1 -%}
+          {%- if forloop.last -%} and {% elsif forloop.first == false %}, {% else %} {% endif -%}
+        {%- endif -%}
+        {{ coauthor }}
+      {%- endfor -%})
+    </span>
+  {%- endif -%}
+</div>
 
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
