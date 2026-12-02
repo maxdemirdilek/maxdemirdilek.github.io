@@ -100,7 +100,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
   <hr>
   <div class="row">
     <div class="col-sm-10">
-      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories, Hopf monads, Hopf algebroids, Hopf adjunctions, and Frobenius--Schur indicators for pivotal Grothendieck--Verdier categories.
+      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories, Hopf monads, Hopf algebroids, Hopf adjunctions, and Frobenius–Schur indicators for pivotal Grothendieck–Verdier categories.
     </div>
   </div>
 </div>
