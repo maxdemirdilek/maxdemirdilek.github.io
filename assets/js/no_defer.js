@@ -12,7 +12,8 @@ $(document).ready(function () {
       $(this).parents('[class*="news"]').length == 0 &&
       $(this).parents('[class*="card"]').length == 0 &&
       $(this).parents('[class*="archive"]').length == 0 &&
-      $(this).parents("code").length == 0
+      $(this).parents("code").length == 0 &&
+      !$(this).hasClass("no-table-hover")
     ) {
       // make table use bootstrap-table
       $(this).attr("data-toggle", "table");
@@ -22,3 +23,4 @@ $(document).ready(function () {
     }
   });
 });
+
