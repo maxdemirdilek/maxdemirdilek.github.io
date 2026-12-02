@@ -37,23 +37,40 @@ I am a PhD student in mathematics at the University of Hamburg, supervised by [<
 
 My mathematical research interests are in algebra, quantum topology and in applications of higher category theory to representation theory.
 
-<div class="text-muted" style="border-right: 1px solid var(--global-divider-color); padding-right: 2rem;">
-    Address:<br>
-    Room:<br>
-    Email:
-  </div>
-
-  <div class="text-muted">
-    <div style="margin-bottom: 1.25rem;">
-      Universität Hamburg<br>
-      Fachbereich Mathematik<br>
-      Bundesstraße 55<br>
-      20146 Hamburg
-    </div>
-    <div style="margin-bottom: 1.25rem;">Geomatikum 334</div>
-    <div>max (at) demirdilek (dot) uni-hamburg.de</div>
-  </div>
-</div>
+<table class="table table-borderless w-auto" style="border-collapse: collapse;">
+  <tbody>
+    <tr>
+      <th scope="row" class="text-muted fw-normal"
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0;">
+        Address:
+      </th>
+      <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
+        Universität Hamburg<br>
+        Fachbereich Mathematik<br>
+        Bundesstraße 55<br>
+        20146 Hamburg
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" class="text-muted fw-normal"
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0;">
+        Room:
+      </th>
+      <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
+        Geomatikum 334
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" class="text-muted fw-normal"
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 0.5rem 0;">
+        Email:
+      </th>
+      <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
+        max (at) demirdilek (dot) uni-hamburg.de
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <br>
 
