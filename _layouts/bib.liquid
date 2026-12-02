@@ -95,7 +95,7 @@
           (With
           {%- for coauthor in coauthor_links -%}
             {%- if forloop.length > 1 -%}
-              {%- if forloop.last -%} and {% elsif forloop.first == false %}, {% else %}  {% endif -%}
+              {%- if forloop.last -%}and {% elsif forloop.first == false %}, {% else %}  {% endif -%}
             {%- endif -%}
             {{ coauthor }}
           {%- endfor -%}
