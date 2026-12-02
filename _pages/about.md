@@ -33,10 +33,6 @@ _styles: |
   }
 ---
 
-I am a PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Centre 1624</ins>](https://www.sfb1624.uni-hamburg.de/).
-
-My mathematical research interests are in algebra, quantum topology and in applications of higher category theory to representation theory.
-
 <table class="table table-borderless w-auto no-table-hover" style="border-collapse: collapse;">
   <tbody>
     <tr>
@@ -71,6 +67,13 @@ My mathematical research interests are in algebra, quantum topology and in appli
     </tr>
   </tbody>
 </table>
+
+<h5><span class="font-weight-bold">About me</span></h5>
+<hr>
+
+I am a PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Centre 1624</ins>](https://www.sfb1624.uni-hamburg.de/).
+
+My mathematical research interests are in algebra, quantum topology and in applications of higher category theory to representation theory.
 
 <br>
 
