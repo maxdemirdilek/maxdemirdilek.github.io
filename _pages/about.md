@@ -94,13 +94,13 @@ My mathematical research interests are in algebra, quantum topology and in appli
 <div class="publications" style="padding-left: 1.5rem;">
   <div class="row">
     <div class="col-sm-10">
-      My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible objects by a certain class of diagrams.
+      My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible distributors as shift monoidal categories up to Frobenius linearly distributive equivalence.
     </div>
   </div>
   <hr>
   <div class="row">
     <div class="col-sm-10">
-      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories.
+      My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories, Hopf monads, Hopf algebroids, Hopf adjunctions, and Frobenius–Schur indicators for pivotal Grothendieck–Verdier categories.
     </div>
   </div>
 </div>
@@ -112,7 +112,7 @@ My mathematical research interests are in algebra, quantum topology and in appli
 
 <div class="publications" style="padding-left: 1.5rem;">
   <div class="row">
-    <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and the BGG category O.
+    <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and tilting modules.
     </div>
   </div>
   <hr>
