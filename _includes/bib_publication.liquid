@@ -138,9 +138,6 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% if entry.type == 'article' and entry.volume and entry.pages and entry.year %}
       {% capture periodical %}<em>{{ entry.journal }}</em> {{ entry.volume }} ({{ entry.year }}), {{ entry.pages }}{% endcapture %}
-    {% endif %}
-    {% if entry.type == 'article' and entry.year %}
-      {% capture periodical %}<em>{{ entry.journal }}</em> ({{ entry.year }}) {% endcapture %}
     {% else %}
       {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     {% endif %}
