@@ -33,7 +33,7 @@ max (dot) demirdilek (at) uni-hamburg.de
 <h5><span class="font-weight-bold">Preprints</span></h5>
 <hr>
 
-<div class="publications">
+<div class="publications" style="padding-left: 1.5rem;">
   {% bibliography -q @*[publication_type=preprint] %}
 </div>
 
