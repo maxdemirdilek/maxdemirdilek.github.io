@@ -13,6 +13,20 @@ profile:
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
+
+_styles: |
+  .post article a {
+    text-decoration: none;
+    border-bottom: 1px dashed var(--global-theme-color);
+  }
+
+  .post article a ins {
+    text-decoration: none;
+  }
+
+  .post article a:hover {
+    border-bottom-style: solid;
+  }
 ---
 
 I am a PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Center 1624</ins>](https://www.sfb1624.uni-hamburg.de).
