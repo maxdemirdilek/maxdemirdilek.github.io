@@ -82,6 +82,11 @@ jobs:
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade jupyter
+          cat >> _config.yml <<'YAML'
+          filtered_bibtex_keywords:
+            - bibtex_show
+            - publication_type
+          YAML
           export JEKYLL_ENV=production
           bundle exec jekyll build
       - name: Purge unused CSS 🧹
