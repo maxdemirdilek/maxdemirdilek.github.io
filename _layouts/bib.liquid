@@ -75,12 +75,12 @@
               {%- endif -%}
             {%- endfor -%}
             {%- if coauthor_url -%}
-              <a href="{{ coauthor_url }}">{{ author.first }} {{ author.last }}</a>
+              <a href="{{ coauthor_url }}">{{ author.first | slice: 0 }} {{ author.last }}</a>
             {%- else -%}
-              {{ author.first }} {{ author.last }}
+              {{ author.first | slice: 0 }} {{ author.last }}
             {%- endif -%}
           {%- else -%}
-            {{ author.first }} {{ author.last }}
+            {{ author.first | slice: 0 }} {{ author.last }}
           {%- endif -%}
         {%- endcapture -%}
 
