@@ -96,8 +96,8 @@ My mathematical research interests are in algebra, quantum topology and in appli
     <div class="col-sm-10">
       My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible distributors as shift monoidal categories up to Frobenius linearly distributive equivalence.
     </div>
-  <hr>
   </div>
+  <hr>
   <div class="row">
     <div class="col-sm-10">
       My <a href="https://drive.google.com/file/d/1gj5UtUiXkceE_ALid8IYQCv4w3LK3G4J/view?usp=sharing"><ins>master's thesis</ins></a> uses surface diagrams to study Frobenius algebras in linearly distributive categories, Hopf monads, Hopf algebroids, Hopf adjunctions, and Frobenius-Schur indicators for pivotal Grothendieck-Verdier categories.
@@ -112,8 +112,8 @@ My mathematical research interests are in algebra, quantum topology and in appli
   <div class="row">
     <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and tilting theory at the University of Hamburg.
 </div>
-  <hr>
-  </div>
+</div>
+<hr>
   <div class="row">
     <div class="col-sm-10">      
 <a href="/assets/pdf/The_Jacobson_density_theorem.pdf"><ins>What is dense about Jacobson's density theorem?</ins></a> A short note explaining the name density theorem, using some elementary topology.
