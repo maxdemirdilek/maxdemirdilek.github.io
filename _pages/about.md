@@ -1,6 +1,6 @@
 ---
 layout: about
-title: Home
+title: Contact
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
