@@ -645,6 +645,11 @@ footer.sticky-bottom {
 
 // Publications
 
+.muted {
+  color: var(--global-text-color-light);
+  font-style: italic;
+}
+
 .publications {
   margin-top: 2rem;
 
