@@ -8,9 +8,13 @@ nav_order: 4
 #display_categories: [work, fun]
 horizontal: false
 ---
-
-<summary><h6 style="display:inline"><span class="font-weight-bold">Publications and Preprints</span></h6></summary>
-  <strong>Higher rewriting for strong linearly distributive coherence</strong> (With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>)
+<summary style="list-style: none; cursor: pointer;">
+  <h4 style="display: inline;">
+    <span class="font-weight-bold">Publications and Preprints</span>
+  </h4>
+</summary>
+  
+<strong>Higher rewriting for strong linearly distributive coherence</strong> (With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>)
   <br> 
   <span class="muted">Preprint. Submitted.</span>
   <br>
@@ -18,7 +22,7 @@ horizontal: false
   <ins>arXiv:2611.34596</ins></a>
 <hr style="border: 0; border-top: 1px solid var(--global-divider-color);">
 
-<strong>Linearly distributive coherence in the absence of units</strong> With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>. 
+<strong>Linearly distributive coherence in the absence of units</strong> (With <a href="https://www.math.uni-hamburg.de/home/reiher/">Christian Reiher</a> and <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>) 
 <br>
 Preprint. Submitted.
 <br>
@@ -30,6 +34,7 @@ Preprint. Submitted.
 <hr style="border: 0; border-top: 1px solid var(--global-divider-color);">
 <a href="https://arxiv.org/abs/2503.13325"><ins>Surface Diagrams for Frobenius Algebras and Frobenius-Schur Indicators in Grothendieck-Verdier Categories.</ins></a> With <a href="https://www.math.uni-hamburg.de/home/schweigert/">Christoph Schweigert</a>. <i>Higher Structures</i> (accepted). See also the <a href="https://maxdemirdilek.github.io/Research/SurfaceDiagrams">additional STL and HOM files</a> and the <a href="/assets/pdf/Addendum.pdf">addendum</a>. <a href="https://www.qu.uni-hamburg.de/research/highlights/2026/26-03-16-bpa-demirdilek.html"><ins>Here</ins></a> is a popular science summary of some of the paper.
 <br>
+
 <summary><h6 style="display:inline"><span class="font-weight-bold">Theses</span></h6></summary>
 <ul>
 <li> My <a href="https://drive.google.com/file/d/13EyI9eTgfvTnlHWxnKYQZ2IcJ5FZeQFS/view?usp=sharing"><ins>bachelor's thesis</ins></a> characterizes linearly distributive categories with invertible distributors as shift monoidal categories up to Frobenius linearly distributive equivalence. </li>
