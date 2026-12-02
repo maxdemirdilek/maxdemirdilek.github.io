@@ -27,3 +27,10 @@ Bundesstrasse 55\
 D-20146 Hamburg\
 Raum 335\
 max (dot) demirdilek (at) uni-hamburg.de
+
+<h2>Preprints</h2>
+<hr>
+
+<div class="publications">
+  {% bibliography -q @*[publication_type=preprint] %}
+</div>
