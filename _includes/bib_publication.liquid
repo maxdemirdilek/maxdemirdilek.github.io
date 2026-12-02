@@ -136,6 +136,11 @@
       {% include hook/bib.liquid %}
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
+    {% if entry.type == 'article' and entry.volume and entry.pages and entry.year %}
+  {% capture periodical %}<em>{{ entry.journal }}</em> {{ entry.volume }} ({{ entry.year }}), {{ entry.pages }}{% endcapture %}
+{% else %}
+  {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+{% endif %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
