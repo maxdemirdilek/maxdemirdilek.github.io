@@ -826,6 +826,16 @@ footer.sticky-bottom {
   }
 }
 
+.publications ol.bibliography li {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.publications ol.bibliography li:last-child {
+  border-bottom: 0;
+}
+
 // Rouge Color Customization
 figure.highlight {
   margin: 0 0 1rem;
