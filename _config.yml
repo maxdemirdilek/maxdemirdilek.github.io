@@ -36,7 +36,16 @@ socials_in_search: false
 # Dimensions
 max_width: 930px
 
-# TODO: add layout settings (single page vs. multi-page)
+# -----------------------------------------------------------------------------
+# Scholar
+# -----------------------------------------------------------------------------
+
+scholar:
+  last_name: Demirdilek
+  first_name: Max
+  source: ./_bibliography/
+  bibliography: papers.bib
+  bibliography_template: bib
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
