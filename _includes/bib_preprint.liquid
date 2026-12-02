@@ -146,8 +146,10 @@
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
+      {% assign has_link = false %}
       {% if entry.arxiv %}
         <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
+        {% assign has_link = true %}
       {% endif %}
       {% if entry.bibtex_show %}
         {% if has_link %} | {% endif %}
