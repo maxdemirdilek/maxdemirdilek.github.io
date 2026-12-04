@@ -98,7 +98,7 @@
               {%- if forloop.length > 1 -%}
                 {%- if forloop.last -%}
                   {%- if forloop.length > 2 -%}, {% else %}  {% endif -%}
-                  and
+                  and{{ ' ' }}
                 {%- elsif forloop.first == false -%}
                   ,
                 {% endif -%}
