@@ -40,7 +40,7 @@
       {%- if entry.display_coauthors -%}
         <span class="author">
           (with {{ entry.display_coauthors -}}
-          {%- if entry.display_editors %} Editors{% endif %}
+          {%- if entry.display_editors %} Editors:{% endif %}
         </span>
       {%- elsif entry.display_editors -%}
         <span class="author"> (edited by </span>
