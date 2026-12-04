@@ -134,22 +134,22 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - [SANDWICH Seminar](https://talks.cam.ac.uk/show/index/178681/), Computer Laboratory, University of Cambridge, November 2026\
   _Linearly distributive coherence in the absence of units_
 - Workshop [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026\
-  _More on Grothendieck--Verdier categories_. [Slides](https://vanantwerpen.github.io/BraidingNewGround/program/Demirdilek_Schweigert.pdf)
+  _More on Grothendieck--Verdier categories_. [Slides](https://vanantwerpen.github.io/BraidingNewGround/program/Demirdilek_Schweigert.pdf).
 - Conference [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026\
   _Grothendieck--Verdier functors_
-- Série d'exposés _Outils algébriques en théorie conforme des champs_, University of Burgundy, Dijon, December 2025\
+- Série d'exposés [_Outils algébriques en théorie conforme des champs_](https://lukas-woike.github.io/oacft/), University of Burgundy, December 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
-- Research Seminar of Catherine Meusburger, FAU Erlangen-Nürnberg, November 2025\
+- [Research Seminar of Catherine Meusburger](https://en.www.math.fau.de/lie-groups/lie-gveranstaltungskalender-lie-gruppen-2/lectures-ws-2025-2026/#03112025-m-demirdilek-universitaet-hamburg-surface-diagrams-for-grothendieck-verdier-duality), FAU Erlangen-Nürnberg, November 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
-- Conference _CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_, Institut Pascal, Paris-Saclay University, October 2025\
-  _A Lifting Theorem for Grothendieck--Verdier Categories_
-- *Symposium: 20 Years of MIN Faculty*, University of Hamburg, October 2025\
+- Conference [_CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/cft-algebraic-topological-and-probabilistic-approaches-correlators-conformal-field-theory), Institut Pascal, Paris-Saclay University, October 2025\
+  _A Lifting Theorem for Grothendieck--Verdier Categories_ [Video](https://youtu.be/vLpc06DlZrY?si=l-GohpybHfS58437).
+- [*Symposium: 20 Years of MIN Faculty*](https://www.conferences.uni-hamburg.de/event/643/), University of Hamburg, October 2025\
   _Linear Logic, Representations of Symmetries, and Surface Diagrams_
-- Research Seminar *Representation Theory*, RWTH Aachen, May 2025\
+- [*Joint Algebra Seminar*](https://jas.rwth-aachen.de), RWTH Aachen, May 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
-- Conference _Thirteenth Symposium on Compositional Structures_, University College London, April 2025\
-  _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
-- Atlantic Category Theory Seminar, Dalhousie University, February 2025\
+- Conference [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025\
+  _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_. [Slides](https://www.cl.cam.ac.uk/events/syco/13/static/slides/demirdilek.pdf).
+- [Atlantic Category Theory Seminar](https://ckrulewski.notion.site/Past-ATCAT-Schedules-2a91d9b184b980f9af14c70030c59fa2), Dalhousie University, February 2025\
   _Surface Diagrams for Grothendieck--Verdier Categories_
-- Algebra Seminar, University of Aberdeen, December 2024\
+- [Algebra Seminar](https://www.abdn.ac.uk/ncs/departments/mathematics/seminars-and-events/), University of Aberdeen, December 2024\
   _Surface Diagrams for Grothendieck--Verdier Categories_
