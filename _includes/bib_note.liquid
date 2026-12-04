@@ -37,7 +37,9 @@
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <div class="title-with-coauthors">
       <span class="title">{{ entry.title }}</span>
-      {%- if entry.display_editors -%}
+      {%- if entry.display_coauthors -%}
+        <span class="author"> (with {{ entry.display_coauthors }}{% if entry.display_editors %} Edited by {{ entry.display_editors }}{% endif %})</span>
+      {%- elsif entry.display_editors -%}
         <span class="author"> (edited by {{ entry.display_editors }})</span>
       {%- endif -%}
     </div>
