@@ -71,7 +71,7 @@ _styles: |
         ORCID:
       </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
-        [0009-0002-5916-0079](https://orcid.org/0009-0002-5916-0079)
+        [<ins>0009-0002-5916-0079</ins>](https://orcid.org/0009-0002-5916-0079)
       </td>
     </tr>
   </tbody>
