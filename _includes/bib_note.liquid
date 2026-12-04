@@ -47,88 +47,94 @@
     <div class="title-with-coauthors">
       <span class="title">{{ entry.title }}</span>
 
-      {%- assign coauthor_links = '' | split: '' -%}
-      {%- assign coauthor_names = '' | split: '' -%}
+      {%- if entry.display_editors -%}
+        <span class="author">(edited by {{ entry.display_editors }})</span>
+      {%- endif -%}
 
-      {%- for author in entry.author_array -%}
-        {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
-        {%- assign author_is_self = false -%}
+      {%- unless entry.display_editors -%}
+        {%- assign coauthor_links = '' | split: '' -%}
+        {%- assign coauthor_names = '' | split: '' -%}
 
-        {%- if site.scholar.last_name contains author_last_name
-          and site.scholar.first_name contains author.first
-        -%}
-          {%- assign author_is_self = true -%}
-        {%- endif -%}
+        {%- for author in entry.author_array -%}
+          {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+          {%- assign author_is_self = false -%}
 
-        {%- unless author_is_self -%}
-          {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
-          {%- capture coauthor_name -%}
-            {%- if site.data.coauthors[clean_last_name] -%}
-              {%- assign coauthor_url = null -%}
-              {%- for coauthor in site.data.coauthors[clean_last_name] -%}
-                {%- if coauthor.firstname contains author.first -%}
-                  {%- assign coauthor_url = coauthor.url -%}
-                  {%- break -%}
+          {%- if site.scholar.last_name contains author_last_name
+            and site.scholar.first_name contains author.first
+          -%}
+            {%- assign author_is_self = true -%}
+          {%- endif -%}
+
+          {%- unless author_is_self -%}
+            {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+            {%- capture coauthor_name -%}
+              {%- if site.data.coauthors[clean_last_name] -%}
+                {%- assign coauthor_url = null -%}
+                {%- for coauthor in site.data.coauthors[clean_last_name] -%}
+                  {%- if coauthor.firstname contains author.first -%}
+                    {%- assign coauthor_url = coauthor.url -%}
+                    {%- break -%}
+                  {%- endif -%}
+                {%- endfor -%}
+                {%- if coauthor_url -%}
+                  <a href="{{ coauthor_url }}">{{ author.first | slice: 0 }}. {{ author.last }}</a>
+                {%- else -%}
+                  {{ author.first | slice: 0 }}. {{ author.last }}
                 {%- endif -%}
-              {%- endfor -%}
-              {%- if coauthor_url -%}
-                <a href="{{ coauthor_url }}">{{ author.first | slice: 0 }}. {{ author.last }}</a>
               {%- else -%}
                 {{ author.first | slice: 0 }}. {{ author.last }}
               {%- endif -%}
-            {%- else -%}
-              {{ author.first | slice: 0 }}. {{ author.last }}
-            {%- endif -%}
-          {%- endcapture -%}
+            {%- endcapture -%}
 
-          {%- assign coauthor_links = coauthor_links | push: coauthor_name -%}
-          {%- assign coauthor_full_name = author.first | append: ' ' | append: author_last_name -%}
-          {%- assign coauthor_names = coauthor_names | push: coauthor_full_name -%}
-        {%- endunless -%}
-      {%- endfor -%}
-
-      {%- assign coauthor_count = coauthor_links | size -%}
-      {%- assign selected_coauthor_links = '' | split: '' -%}
-      {%- assign display_coauthors = entry.display_coauthors -%}
-
-      {%- if entry.key == '2026skeinlasagnamodulesnotes' and display_coauthors == nil -%}
-        {%- assign display_coauthors = 'Soheil Azarpendar|Julia Bierent|Jennifer Brown' -%}
-      {%- endif -%}
-
-      {%- if display_coauthors -%}
-        {%- assign display_coauthors = display_coauthors | split: '|' -%}
-        {%- for coauthor_link in coauthor_links -%}
-          {%- assign coauthor_full_name = coauthor_names[forloop.index0] | strip | downcase | remove_accents -%}
-          {%- for display_name in display_coauthors -%}
-            {%- assign display_name_clean = display_name | strip | downcase | remove_accents -%}
-            {%- if coauthor_full_name == display_name_clean -%}
-              {%- assign selected_coauthor_links = selected_coauthor_links | push: coauthor_link -%}
-            {%- endif -%}
-          {%- endfor -%}
+            {%- assign coauthor_links = coauthor_links | push: coauthor_name -%}
+            {%- assign coauthor_full_name = author.first | append: ' ' | append: author_last_name -%}
+            {%- assign coauthor_names = coauthor_names | push: coauthor_full_name -%}
+          {%- endunless -%}
         {%- endfor -%}
-      {%- else -%}
-        {%- assign selected_coauthor_links = coauthor_links -%}
-      {%- endif -%}
 
-      {%- assign selected_coauthor_count = selected_coauthor_links | size -%}
-      {%- if selected_coauthor_count > 0 -%}
-        <span class="author">
-          (with&nbsp;
-          {%- for coauthor in selected_coauthor_links -%}
-            {%- if selected_coauthor_count > 1 -%}
-              {%- if forloop.last -%}
-                {%- if selected_coauthor_count > 2 -%},&nbsp;{% else %}&nbsp;{% endif -%}
-                and&nbsp;
-              {%- elsif forloop.first == false -%}
-                ,&nbsp;
+        {%- assign coauthor_count = coauthor_links | size -%}
+        {%- assign selected_coauthor_links = '' | split: '' -%}
+        {%- assign display_coauthors = entry.display_coauthors -%}
+
+        {%- if entry.key == '2026skeinlasagnamodulesnotes' and display_coauthors == nil -%}
+          {%- assign display_coauthors = 'Soheil Azarpendar|Julia Bierent|Jennifer Brown' -%}
+        {%- endif -%}
+
+        {%- if display_coauthors -%}
+          {%- assign display_coauthors = display_coauthors | split: '|' -%}
+          {%- for coauthor_link in coauthor_links -%}
+            {%- assign coauthor_full_name = coauthor_names[forloop.index0] | strip | downcase | remove_accents -%}
+            {%- for display_name in display_coauthors -%}
+              {%- assign display_name_clean = display_name | strip | downcase | remove_accents -%}
+              {%- if coauthor_full_name == display_name_clean -%}
+                {%- assign selected_coauthor_links = selected_coauthor_links | push: coauthor_link -%}
               {%- endif -%}
-            {%- endif -%}
-            {{ coauthor }}
+            {%- endfor -%}
           {%- endfor -%}
-          {%- if display_coauthors and coauthor_count > selected_coauthor_count -%},&nbsp;et al.{%- endif -%}
-          )
-        </span>
-      {%- endif -%}
+        {%- else -%}
+          {%- assign selected_coauthor_links = coauthor_links -%}
+        {%- endif -%}
+
+        {%- assign selected_coauthor_count = selected_coauthor_links | size -%}
+        {%- if selected_coauthor_count > 0 -%}
+          <span class="author">
+            (with&nbsp;
+            {%- for coauthor in selected_coauthor_links -%}
+              {%- if selected_coauthor_count > 1 -%}
+                {%- if forloop.last -%}
+                  {%- if selected_coauthor_count > 2 -%},&nbsp;{% else %}&nbsp;{% endif -%}
+                  and&nbsp;
+                {%- elsif forloop.first == false -%}
+                  ,&nbsp;
+                {%- endif -%}
+              {%- endif -%}
+              {{ coauthor }}
+            {%- endfor -%}
+            {%- if display_coauthors and coauthor_count > selected_coauthor_count -%},&nbsp;et al.{%- endif -%}
+            )
+          </span>
+        {%- endif -%}
+      {%- endunless -%}
     </div>
 
     <!-- Journal/Book title and date -->
@@ -161,6 +167,11 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
+    {% if entry.description %}
+      <div class="periodical">
+        {{ entry.description | strip }}
+      </div>
+    {% endif %}
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
