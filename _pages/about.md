@@ -109,7 +109,9 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   {% bibliography -q @*[publication_type=note] %}
 </div>
 
-<div class="publications" style="padding-left: 1.5rem;">
+<hr class="my-2">
+
+<div class="publications" style="padding-left: 1.5rem; margin-top: 0;">
   <div class="row">
     <div class="col-sm-10"> <a href="/assets/pdf/Bases_in_standard_categories.pdf"><ins>Bases in standard categories.</ins></a> Notes for a reading seminar talk on highest weight categories and tilting modules.
     </div>
