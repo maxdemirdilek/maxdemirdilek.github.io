@@ -1,5 +1,7 @@
 {% if entry.publication_type == 'preprint' %}
   {% include bib_preprint.liquid %}
+{% elsif entry.publication_type == 'note' %}
+  {% include bib_note.liquid %}
 {% else %}
   {% include bib_publication.liquid %}
 {% endif %}
