@@ -17,7 +17,7 @@ social: false # includes social icons at the bottom of the page
 _styles: |
   .post article a {
     text-decoration: none;
-    border-bottom: 1px dotted var(--global-theme-color);
+    border-bottom: 1px dashed var(--global-theme-color);
   }
 
   .post article a ins {
