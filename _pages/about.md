@@ -82,7 +82,7 @@ _styles: |
 <h5><span class="font-weight-bold">About me</span></h5>
 <hr>
 
-I am a third-year PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Centre 1624</ins>](https://www.sfb1624.uni-hamburg.de/).
+I am a third-year PhD student in mathematics at the University of Hamburg, supervised by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [Collaborative Research Centre 1624](https://www.sfb1624.uni-hamburg.de/).
 
 My mathematical research interests are in algebra, quantum topology, and higher category theory.
 
