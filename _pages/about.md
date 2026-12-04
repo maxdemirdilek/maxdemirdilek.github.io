@@ -131,7 +131,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5 id="preprints"><span class="font-weight-bold">Invited talks</span></h5>
 <hr>
 
-- SANDWICH Seminar, Computer Laboratory, University of Cambridge, November 2026 \\
+- SANDWICH Seminar, Computer Laboratory, University of Cambridge, November 2026\
 *Linearly distributive coherence in the absence of units*
-- Workshop *Braiding new ground: Vertex algebras meet the Yang-Baxter Equation*, Maynooth University, Ireland, September 2026\\
+- Workshop *Braiding new ground: Vertex algebras meet the Yang-Baxter Equation*, Maynooth University, Ireland, September 2026\
 *More on Grothendieck--Verdier categories*
