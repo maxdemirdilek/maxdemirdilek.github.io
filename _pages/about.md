@@ -145,7 +145,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   _A Lifting Theorem for Grothendieck--Verdier Categories_ [Video](https://youtu.be/vLpc06DlZrY?si=l-GohpybHfS58437).
 - [*Symposium: 20 Years of MIN Faculty*](https://www.conferences.uni-hamburg.de/event/643/), University of Hamburg, October 2025\
   _Linear Logic, Representations of Symmetries, and Surface Diagrams_
-- [*Joint Algebra Seminar*](https://jas.rwth-aachen.de), RWTH Aachen, May 2025\
+- [Joint Algebra Seminar](https://jas.rwth-aachen.de), RWTH Aachen, May 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
 - Conference [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_. [Slides](https://www.cl.cam.ac.uk/events/syco/13/static/slides/demirdilek.pdf).
