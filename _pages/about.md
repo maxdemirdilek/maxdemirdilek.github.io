@@ -143,7 +143,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   _Surface Diagrams for Grothendieck--Verdier Duality_
 - Conference [_CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/cft-algebraic-topological-and-probabilistic-approaches-correlators-conformal-field-theory), Institut Pascal, Paris-Saclay University, October 2025\
   _A Lifting Theorem for Grothendieck--Verdier Categories_ [Video](https://youtu.be/vLpc06DlZrY?si=l-GohpybHfS58437).
-- [*Symposium: 20 Years of MIN Faculty*](https://www.conferences.uni-hamburg.de/event/643/), University of Hamburg, October 2025\
+- [_Symposium: 20 Years of MIN Faculty_](https://www.conferences.uni-hamburg.de/event/643/), University of Hamburg, October 2025\
   _Linear Logic, Representations of Symmetries, and Surface Diagrams_
 - [Joint Algebra Seminar](https://jas.rwth-aachen.de), RWTH Aachen, May 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
