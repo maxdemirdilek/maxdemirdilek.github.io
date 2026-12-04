@@ -128,10 +128,28 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 <br>
 
-<h5 id="preprints"><span class="font-weight-bold">Invited talks</span></h5>
+<h5 id="preprints"><span class="font-weight-bold">Talks</span></h5>
 <hr>
 
 - SANDWICH Seminar, Computer Laboratory, University of Cambridge, November 2026\
 *Linearly distributive coherence in the absence of units*
 - Workshop *Braiding new ground: Vertex algebras meet the Yang-Baxter Equation*, Maynooth University, Ireland, September 2026\
 *More on Grothendieck--Verdier categories*
+- Conference *Coideal Subalgebras and Module Categories*, TU Dresden, August 2026\
+  *Grothendieck--Verdier functors*\
+- Série d'exposés *Outils algébriques en théorie conforme des champs*, University of Burgundy Europe, Dijon, December 2025\
+*Surface Diagrams for Grothendieck--Verdier Duality*
+- Research Seminar of Thomas Creutzig and Catherine Meusburger, FAU Erlangen-Nürnberg, November 2025\
+*Surface Diagrams for Grothendieck--Verdier Duality*
+- Conference talk at the Workshop *CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory*, Institut Pascal, Paris-Saclay University, October 2025\
+*A Lifting Theorem for Grothendieck--Verdier Categories*
+- Symposium: 20 Years of MIN Faculty, Hamburg, October 2025\
+*Linear Logic, Representations of Symmetries, and Surface Diagrams*
+- Research Seminar Representation Theory, RWTH Aachen, May 2025\
+*Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*
+- Conference talk at the *Thirteenth Symposium on Compositional Structures (SYCO 13)*, University College London, April 2025\
+*Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*
+- Atlantic Category Theory Seminar, Dalhousie University (remote), February 2025\
+*Surface Diagrams for Grothendieck--Verdier Categories*
+- Algebra Seminar, University of Aberdeen, December 2024\
+*Surface Diagrams for Grothendieck--Verdier Categories*
