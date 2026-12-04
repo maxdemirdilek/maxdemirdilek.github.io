@@ -49,15 +49,6 @@ _styles: |
     </tr>
     <tr>
       <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0; font-weight: normal;">
-        Room:
-      </th>
-      <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
-        Geomatikum 334
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" class="text-muted fw-normal"
           style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
         Email:
       </th>
