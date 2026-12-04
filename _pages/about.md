@@ -128,28 +128,28 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 <br>
 
-<h5 id="preprints"><span class="font-weight-bold">Talks</span></h5>
+<h5 id="preprints"><span class="font-weight-bold">Talks (Selected)</span></h5>
 <hr>
 
 - SANDWICH Seminar, Computer Laboratory, University of Cambridge, November 2026\
   _Linearly distributive coherence in the absence of units_
-- Workshop _Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_, Maynooth University, Ireland, September 2026\
+- Workshop _Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_, Maynooth University, September 2026\
   _More on Grothendieck--Verdier categories_
 - Conference _Coideal Subalgebras and Module Categories_, TU Dresden, August 2026\
-  _Grothendieck--Verdier functors_\
-- Série d'exposés _Outils algébriques en théorie conforme des champs_, University of Burgundy Europe, Dijon, December 2025\
+  _Grothendieck--Verdier functors_
+- Série d'exposés _Outils algébriques en théorie conforme des champs_, University of Burgundy, Dijon, December 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
-- Research Seminar of Thomas Creutzig and Catherine Meusburger, FAU Erlangen-Nürnberg, November 2025\
+- Research Seminar of Catherine Meusburger, FAU Erlangen-Nürnberg, November 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
-- Conference talk at the Workshop _CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_, Institut Pascal, Paris-Saclay University, October 2025\
+- Conference _CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_, Institut Pascal, Paris-Saclay University, October 2025\
   _A Lifting Theorem for Grothendieck--Verdier Categories_
-- Symposium: 20 Years of MIN Faculty, Hamburg, October 2025\
+- *Symposium: 20 Years of MIN Faculty*, University of Hamburg, October 2025\
   _Linear Logic, Representations of Symmetries, and Surface Diagrams_
-- Research Seminar Representation Theory, RWTH Aachen, May 2025\
+- Research Seminar *Representation Theory*, RWTH Aachen, May 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
-- Conference talk at the _Thirteenth Symposium on Compositional Structures (SYCO 13)_, University College London, April 2025\
+- Conference _Thirteenth Symposium on Compositional Structures_, University College London, April 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
-- Atlantic Category Theory Seminar, Dalhousie University (remote), February 2025\
+- Atlantic Category Theory Seminar, Dalhousie University, February 2025\
   _Surface Diagrams for Grothendieck--Verdier Categories_
 - Algebra Seminar, University of Aberdeen, December 2024\
   _Surface Diagrams for Grothendieck--Verdier Categories_
