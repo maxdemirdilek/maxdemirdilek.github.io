@@ -80,11 +80,15 @@
             {% for editor in editor_links -%}
               {%- if forloop.length > 1 -%}
                 {%- if forloop.last -%}
-                  {%- if forloop.length > 2 -%}, {% else %} {% endif -%}and 
-                {%- elsif forloop.first == false -%}, {% endif -%}
+                  {%- if forloop.length > 2 -%}, {% else %}  {% endif -%}
+                  and
+                {%- elsif forloop.first == false -%}
+                  ,
+                {% endif -%}
               {%- endif -%}
               {{ editor -}}
-            {%- endfor -%})
+            {%- endfor -%}
+            )
           {%- else -%}
             {{ entry.display_editors }})
           {%- endif -%}
@@ -93,11 +97,15 @@
             {% for editor in editor_links -%}
               {%- if forloop.length > 1 -%}
                 {%- if forloop.last -%}
-                  {%- if forloop.length > 2 -%}, {% else %} {% endif -%}and 
-                {%- elsif forloop.first == false -%}, {% endif -%}
+                  {%- if forloop.length > 2 -%}, {% else %}  {% endif -%}
+                  and
+                {%- elsif forloop.first == false -%}
+                  ,
+                {% endif -%}
               {%- endif -%}
               {{ editor -}}
-            {%- endfor -%})</span>
+            {%- endfor -%}
+            )</span>
           {%- else -%}
             {{ entry.display_editors }})</span>
           {%- endif -%}
