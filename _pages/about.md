@@ -119,7 +119,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   <hr>
   <div class="row">
     <div class="col-sm-10">
-<a href="/assets/pdf/The_Jacobson_density_theorem.pdf"><ins>What is dense about Jacobson's density theorem?</ins></a> A short note explaining the name density theorem, using some elementary topology.
+<a href="/assets/pdf/The_Jacobson_density_theorem.pdf"><ins>What is dense about Jacobson's density theorem?</ins></a> A short note explaining the name density theorem, using elementary topology.
     </div>
   </div>
 </div>
