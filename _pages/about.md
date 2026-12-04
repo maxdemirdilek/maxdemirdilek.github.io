@@ -82,7 +82,7 @@ _styles: |
 <h5><span class="font-weight-bold">About me</span></h5>
 <hr>
 
-I am a PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Centre 1624</ins>](https://www.sfb1624.uni-hamburg.de/).
+I am a third-year PhD student in mathematics at the University of Hamburg, supervised by [<ins>Christoph Schweigert</ins>](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [<ins>Collaborative Research Centre 1624</ins>](https://www.sfb1624.uni-hamburg.de/).
 
 My mathematical research interests are in algebra, quantum topology, and higher category theory.
 
@@ -127,3 +127,11 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 </div>
 
 <br>
+
+<h5 id="preprints"><span class="font-weight-bold">Invited talks</span></h5>
+<hr>
+
+- SANDWICH Seminar, Computer Laboratory, University of Cambridge, November 2026 \\
+*Linearly distributive coherence in the absence of units*
+- Workshop *Braiding new ground: Vertex algebras meet the Yang-Baxter Equation*, Maynooth University, Ireland, September 2026\\
+*More on Grothendieck--Verdier categories*
