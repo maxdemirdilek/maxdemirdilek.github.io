@@ -7,7 +7,12 @@
           {% if site.data.venues[entry.abbr].color != blank %}
             {% assign venue_style = site.data.venues[entry.abbr].color | prepend: 'style="background-color:' | append: '"' %}
           {%- endif -%}
-          <abbr class="badge rounded w-100" {% if venue_style %}{{ venue_style }}{% endif -%}>
+          <abbr
+            class="badge rounded w-100"
+            {% if venue_style %}
+              {{- venue_style -}}
+            {% endif -%}
+          >
             {% if site.data.venues[entry.abbr].url %}
               <a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
             {% else %}
@@ -40,10 +45,12 @@
     {% if entry.description or entry.year %}
       <div class="periodical">
         {%- if entry.description -%}
-          {{ entry.description | strip }}{% if entry.year %}.{% endif %}
+          {{ entry.description | strip -}}
+          {%- if entry.year %}.{% endif %}
         {%- endif -%}
         {%- if entry.year -%}
-          {% if entry.description %}&nbsp;{% endif %}{{ entry.year }}.
+          {% if entry.description %}&nbsp;{% endif -%}
+          {{- entry.year }}.
         {%- endif -%}
       </div>
     {% endif %}
@@ -114,7 +121,9 @@
     </div>
 
     {% if entry.abstract %}
-      <div class="abstract hidden"><p>{{ entry.abstract }}</p></div>
+      <div class="abstract hidden">
+        <p>{{ entry.abstract }}</p>
+      </div>
     {% endif %}
 
     {% if entry.bibtex_show %}
