@@ -65,6 +65,15 @@ _styles: |
         <a href="https://orcid.org/0009-0002-5916-0079"><ins>0009-0002-5916-0079</ins></a>
       </td>
     </tr>
+    <tr>
+      <th scope="row" class="text-muted fw-normal"
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
+        arXiv:
+      </th>
+      <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
+        <a href="https://arxiv.org/a/demirdilek_m_1.html"><ins>Demirdilek</ins></a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
