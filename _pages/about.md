@@ -128,7 +128,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 <br>
 
-<h5 id="preprints"><span class="font-weight-bold">Talks (Selection)</span></h5>
+<h5 id="preprints"><span class="font-weight-bold">Talks (selected)</span></h5>
 <hr>
 
 - [SANDWICH Seminar](https://talks.cam.ac.uk/show/index/178681/), Computer Laboratory, University of Cambridge, November 2026\
