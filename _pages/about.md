@@ -135,7 +135,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   _Linearly distributive coherence in the absence of units_
 - Workshop [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026\
   _More on Grothendieck--Verdier categories_. [Slides](https://vanantwerpen.github.io/BraidingNewGround/program/Demirdilek_Schweigert.pdf)
-- Conference _Coideal Subalgebras and Module Categories_, TU Dresden, August 2026\
+- Conference [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026\
   _Grothendieck--Verdier functors_
 - Série d'exposés _Outils algébriques en théorie conforme des champs_, University of Burgundy, Dijon, December 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
