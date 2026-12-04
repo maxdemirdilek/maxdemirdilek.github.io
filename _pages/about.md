@@ -62,7 +62,7 @@ _styles: |
         ORCID:
       </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
-        <a href="https://orcid.org/0009-0002-5916-0079"><ins>0009-0002-5916-0079</ins></a>
+        <a href="https://orcid.org/0009-0002-5916-0079">0009-0002-5916-0079</a>
       </td>
     </tr>
     <tr>
@@ -71,7 +71,7 @@ _styles: |
         arXiv:
       </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
-        <a href="https://arxiv.org/a/demirdilek_m_1.html"><ins>Demirdilek</ins></a>
+        <a href="https://arxiv.org/a/demirdilek_m_1.html">Demirdilek</a>
       </td>
     </tr>
   </tbody>
