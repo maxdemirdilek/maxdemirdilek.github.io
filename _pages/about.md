@@ -142,7 +142,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - [Research Seminar of Catherine Meusburger](https://en.www.math.fau.de/lie-groups/lie-gveranstaltungskalender-lie-gruppen-2/lectures-ws-2025-2026/#03112025-m-demirdilek-universitaet-hamburg-surface-diagrams-for-grothendieck-verdier-duality), FAU Erlangen-Nürnberg, November 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
 - Conference [_CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/cft-algebraic-topological-and-probabilistic-approaches-correlators-conformal-field-theory), Institut Pascal, Paris-Saclay University, October 2025\
-  _A Lifting Theorem for Grothendieck--Verdier Categories_ [Video](https://youtu.be/vLpc06DlZrY?si=l-GohpybHfS58437).
+  _A Lifting Theorem for Grothendieck--Verdier Categories_. [Video](https://youtu.be/vLpc06DlZrY?si=l-GohpybHfS58437).
 - [_Symposium: 20 Years of MIN Faculty_](https://www.conferences.uni-hamburg.de/event/643/), University of Hamburg, October 2025\
   _Linear Logic, Representations of Symmetries, and Surface Diagrams_
 - [Joint Algebra Seminar](https://jas.rwth-aachen.de), RWTH Aachen, May 2025\
