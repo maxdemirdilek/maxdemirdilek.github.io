@@ -59,9 +59,7 @@
           {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
           {%- assign author_is_self = false -%}
 
-          {%- if site.scholar.last_name contains author_last_name
-            and site.scholar.first_name contains author.first
-          -%}
+          {%- if site.scholar.last_name contains author_last_name and site.scholar.first_name contains author.first -%}
             {%- assign author_is_self = true -%}
           {%- endif -%}
 
@@ -96,7 +94,7 @@
         {%- assign selected_coauthor_links = '' | split: '' -%}
         {%- assign display_coauthors = entry.display_coauthors -%}
 
-        {%- if entry.key == '2026skeinlasagnamodulesnotes' and display_coauthors == nil -%}
+        {%- if entry.key == '2026skeinlasagnamodulesnotes' and display_coauthors == null -%}
           {%- assign display_coauthors = 'Soheil Azarpendar|Julia Bierent|Jennifer Brown' -%}
         {%- endif -%}
 
