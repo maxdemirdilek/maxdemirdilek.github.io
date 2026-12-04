@@ -40,10 +40,68 @@
       {%- if entry.display_coauthors -%}
         <span class="author">
           (with {{ entry.display_coauthors -}}
-          {%- if entry.display_editors %} Edited by {{ entry.display_editors }}{% endif %})</span
-        >
+          {%- if entry.display_editors %} Edited by{% endif %}
+        </span>
       {%- elsif entry.display_editors -%}
-        <span class="author"> (edited by {{ entry.display_editors }})</span>
+        <span class="author"> (edited by </span>
+      {%- endif -%}
+
+      {%- if entry.display_editors -%}
+        {%- assign editor_links = '' | split: '' -%}
+        {%- for author in entry.author_array -%}
+          {%- if entry.display_editors contains author.last -%}
+            {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+            {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+            {%- capture editor_name -%}
+              {%- if site.data.coauthors[clean_last_name] -%}
+                {%- assign editor_url = null -%}
+                {%- for editor in site.data.coauthors[clean_last_name] -%}
+                  {%- if editor.firstname contains author.first -%}
+                    {%- assign editor_url = editor.url -%}
+                    {%- break -%}
+                  {%- endif -%}
+                {%- endfor -%}
+                {%- if editor_url -%}
+                  <a href="{{ editor_url }}">{{ author.first }} {{ author.last }}</a>
+                {%- else -%}
+                  {{ author.first }} {{ author.last }}
+                {%- endif -%}
+              {%- else -%}
+                {{ author.first }} {{ author.last }}
+              {%- endif -%}
+            {%- endcapture -%}
+            {%- assign editor_links = editor_links | push: editor_name -%}
+          {%- endif -%}
+        {%- endfor -%}
+
+        {%- assign editor_count = editor_links | size -%}
+        {%- if entry.display_coauthors -%}
+          {%- if editor_count > 0 -%}
+            {% for editor in editor_links -%}
+              {%- if forloop.length > 1 -%}
+                {%- if forloop.last -%}
+                  {%- if forloop.length > 2 -%}, {% else %} {% endif -%}and 
+                {%- elsif forloop.first == false -%}, {% endif -%}
+              {%- endif -%}
+              {{ editor -}}
+            {%- endfor -%})
+          {%- else -%}
+            {{ entry.display_editors }})
+          {%- endif -%}
+        {%- else -%}
+          {%- if editor_count > 0 -%}
+            {% for editor in editor_links -%}
+              {%- if forloop.length > 1 -%}
+                {%- if forloop.last -%}
+                  {%- if forloop.length > 2 -%}, {% else %} {% endif -%}and 
+                {%- elsif forloop.first == false -%}, {% endif -%}
+              {%- endif -%}
+              {{ editor -}}
+            {%- endfor -%})</span>
+          {%- else -%}
+            {{ entry.display_editors }})</span>
+          {%- endif -%}
+        {%- endif -%}
       {%- endif -%}
     </div>
 
