@@ -28,6 +28,10 @@ _styles: |
     border-bottom-style: solid;
   }
 
+  .post article a em {
+  color: inherit;
+  }
+
   .navbar-brand {
     font-weight: bold;
   }
