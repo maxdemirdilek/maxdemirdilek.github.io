@@ -5,3 +5,23 @@ reiher:
 schweigert:
   - firstname: ["Christoph"]
     url: https://www.math.uni-hamburg.de/home/schweigert/
+
+brown:
+  - firstname: ["Jennifer"]
+    url: https://jmhbrown.github.io
+
+haïoun:
+  - firstname: ["Benjamin"]
+    url: https://perso.math.univ-toulouse.fr/bhaioun/
+
+jordan:
+  - firstname: ["David"]
+    url: https://webhomes.maths.ed.ac.uk/~djordan/
+
+kinnear:
+  - firstname: ["Patrick"]
+    url: https://patrickkinnear.github.io
+
+romaidis:
+  - firstname: ["Iordanis"]
+    url: https://sites.google.com/view/iordanis-romaidis/home
