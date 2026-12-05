@@ -194,9 +194,9 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5 id="outreach"><span class="font-weight-bold">Outreach</span></h5>
 <hr>
 
-- Unsigned popular science article, *In drei Dimensionen sieht man mehr*, featuring [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/) and discussing the paper [*Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*](https://arxiv.org/abs/2503.13325), published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
-- Runner-up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: [*How to
-Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*](https://www.science-slam.com/slammer/max-demirdilek/)
+- Unsigned popular science article, _In drei Dimensionen sieht man mehr_, featuring [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/) and discussing the paper [_Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_](https://arxiv.org/abs/2503.13325), published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
+- Runner-up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: [_How to
+  Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)_](https://www.science-slam.com/slammer/max-demirdilek/)
 - Contributed to the organization of the [Náboj 2025](https://math.naboj.org/gb/en/) mathematics competition in Hamburg
 
 <br>
@@ -204,8 +204,8 @@ Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*](https://www.
 <h5 id="awards"><span class="font-weight-bold">Awards</span></h5>
 <hr>
 
-- In 2025, I was awarded a one-year membership in the [*Deutsche Mathematiker-Vereinigung*](https://de.wikipedia.org/wiki/Deutsche_Mathematiker-Vereinigung) in recognition of graduating with distinction in mathematics
-- My first research paper, [*Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*](https://arxiv.org/abs/2503.13325), received the 2026 best paper award from the Cluster of Excellence [*Quantum Universe*](https://gepris.dfg.de/project/390833306/?lang=en)
-- During my master's studies, I was awarded scholarships from both the [*Studienstiftung des deutschen Volkes*](https://en.wikipedia.org/wiki/Studienstiftung_des_deutschen_Volkes) and the [*Deutschlandstipendium*](https://de.wikipedia.org/wiki/Deutschlandstipendium)
+- In 2025, I was awarded a one-year membership in the [_Deutsche Mathematiker-Vereinigung_](https://de.wikipedia.org/wiki/Deutsche_Mathematiker-Vereinigung) in recognition of graduating with distinction in mathematics
+- My first research paper, [_Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_](https://arxiv.org/abs/2503.13325), received the 2026 best paper award from the Cluster of Excellence [_Quantum Universe_](https://gepris.dfg.de/project/390833306/?lang=en)
+- During my master's studies, I was awarded scholarships from both the [_Studienstiftung des deutschen Volkes_](https://en.wikipedia.org/wiki/Studienstiftung_des_deutschen_Volkes) and the [_Deutschlandstipendium_](https://de.wikipedia.org/wiki/Deutschlandstipendium)
 
 <br>
