@@ -141,7 +141,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   _More on Grothendieck--Verdier categories_. [Slides](https://vanantwerpen.github.io/BraidingNewGround/program/Demirdilek_Schweigert.pdf).
 - Conference [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026\
   _Grothendieck--Verdier functors_
-- Série d'exposés [_Outils algébriques en théorie conforme des champs_](https://lukas-woike.github.io/oacft/), University of Burgundy, December 2025\
+- Série d'exposés [_Outils algébriques en théorie conforme des champs_](https://lukas-woike.github.io/oacft/), University of Burgundy Europe, Dijon, December 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
 - [Research Seminar of Catherine Meusburger](https://en.www.math.fau.de/lie-groups/lie-gveranstaltungskalender-lie-gruppen-2/lectures-ws-2025-2026/#03112025-m-demirdilek-universitaet-hamburg-surface-diagrams-for-grothendieck-verdier-duality), FAU Erlangen-Nürnberg, November 2025\
   _Surface Diagrams for Grothendieck--Verdier Duality_
@@ -164,16 +164,16 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <hr>
 
 - [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026
-- [_Algebra and Geometry meets Quantum Fields and Strings_](https://www.conferences.uni-hamburg.de/event/708/), Universität Hamburg, August 2026
-- [_Future directions in tensor categories_](https://math-events.uni-bonn.de/event/838/), Universität Bonn, August 2026
+- [_Algebra and Geometry meets Quantum Fields and Strings_](https://www.conferences.uni-hamburg.de/event/708/), University of Hamburg, August 2026
+- [_Future directions in tensor categories_](https://math-events.uni-bonn.de/event/838/), University of Bonn, August 2026
 - [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026
-- [_Higher Structures from Symmetries in Quantum Field Theory_](https://ems.press/journals/owr/articles/14299913), Oberwolfach, March 2026
+- [_Higher Structures from Symmetries in Quantum Field Theory_](https://ems.press/journals/owr/articles/14299913), Mathematisches Forschungsinstitut Oberwolfach, March 2026
 - [_Lasagna skein modules_](https://sites.google.com/view/stoat-workshop/home), Scottish Talbot On Algebra and Topology (STOAT), Crianlarich, January 2026
 - [_CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/cft-algebraic-topological-and-probabilistic-approaches-correlators-conformal-field-theory), Institut Pascal, Paris-Saclay University, October 2025
-- [_Higher Structures: Recent developments and applications_](https://www.math.uni-hamburg.de/home/dyckerhoff/HigherStructuresWorkshop2025/), Hamburg, September 2025
-- [_Subfactors and Applications_](https://publications.mfo.de/handle/mfo/4375), Oberwolfach, July 2025
+- [_Higher Structures: Recent developments and applications_](https://www.math.uni-hamburg.de/home/dyckerhoff/HigherStructuresWorkshop2025/), University of Hamburg, September 2025
+- [_Subfactors and Applications_](https://publications.mfo.de/handle/mfo/4375), Mathematisches Forschungsinstitut Oberwolfach, July 2025
 - [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025
-- [Opening conference of the collaborative research center _Higher Structures, Moduli Spaces and Integrability_](https://www.conferences.uni-hamburg.de/event/580/), Hamburg, October 2024
+- [Opening conference of the collaborative research center _Higher Structures, Moduli Spaces and Integrability_](https://www.conferences.uni-hamburg.de/event/580/), University of Hamburg, October 2024
 - [_Category Theory Octoberfest 2022_](https://richardblute.ca/octoberfest-2022/), remote, October 2022
 
 <br>
