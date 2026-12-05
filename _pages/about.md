@@ -165,7 +165,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 - [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026
 - [_Algebra and Geometry meets Quantum Fields and Strings_](https://www.conferences.uni-hamburg.de/event/708/), Universität Hamburg, August 2026
-- _Future directions in tensor categories_(https://math-events.uni-bonn.de/event/838/), Universität Bonn, August 2026
+- [_Future directions in tensor categories_](https://math-events.uni-bonn.de/event/838/), Universität Bonn, August 2026
 - [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026
 - [_Higher Structures from Symmetries in Quantum Field Theory_](https://ems.press/journals/owr/articles/14299913), Oberwolfach, March 2026
 - [_Lasagna skein modules_](https://sites.google.com/view/stoat-workshop/home), Scottish Talbot On Algebra and Topology (STOAT), Crianlarich, January 2026
