@@ -171,8 +171,6 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - Tutor _Lineare Algebra und Analytische Geometrie II_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), summer term 2022
 - Tutor _Lineare Algebra und Analytische Geometrie I_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), winter term 2021/22
 
-<br>
-
 <h5 id="outreach"><span class="font-weight-bold">Outreach</span></h5>
 <hr>
 
