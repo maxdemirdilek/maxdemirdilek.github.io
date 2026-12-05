@@ -68,6 +68,11 @@
             <a class="nav-link" href="{{ '/#teaching' | relative_url }}">Teaching</a>
           </li>
 
+          <!-- Outreach -->
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/#outreach' | relative_url }}">Outreach</a>
+          </li>
+
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
