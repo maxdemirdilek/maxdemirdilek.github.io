@@ -177,7 +177,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <hr>
 
 - Unsigned popular science article, *In drei Dimensionen sieht man mehr*, featuring Christoph Schweigert and discussing the paper *Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*, published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
-- Runner-Up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: [*How to
+- Runner-up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: [*How to
 Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*](https://www.science-slam.com/slammer/max-demirdilek/)
 - Co-organized the [Náboj 2025](https://math.naboj.org/gb/en/) mathematics competition in Hamburg
 
