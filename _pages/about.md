@@ -163,10 +163,10 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5 id="teaching"><span class="font-weight-bold">Teaching</span></h5>
 <hr>
 
-- Substitute lecturer for *Lineare Algebra und Analytische Geometrie I*, Winter term 2025/26
--  Oral exam invigilator for the master's courses *Hopf algebras, quantum groups and topological field theory* (with [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), *Nichols Algebras and Tensor Categories* (with [Simon Lentner](http://simon.lentner.net)), and *Advanced Algebra* (with [Patrick Kinnear](https://patrickkinnear.github.io) and [Chris Raymond](http://chris-raymond.com/index.html)).
-- Tutor *Topologie I*, Winter term 2023/24
-- Tutor *Mathematik für Physiker IV*, Summer term 2023
-- Tutor *Mathematik I (Lehramt Sekundarstufe)*, Winter term 2022/23
-- Tutor *Lineare Algebra und Analytische Geometrie II*, Summer term 2022
-- Tutor  *Lineare Algebra und Analytische Geometrie I*, Winter term 2021/22
+- Substitute lecturer for _Lineare Algebra und Analytische Geometrie I_, Winter term 2025/26
+- Oral exam invigilator for the master's courses _Hopf algebras, quantum groups and topological field theory_ (with [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), _Nichols Algebras and Tensor Categories_ (with [Simon Lentner](http://simon.lentner.net)), and _Advanced Algebra_ (with [Patrick Kinnear](https://patrickkinnear.github.io) and [Chris Raymond](http://chris-raymond.com/index.html)).
+- Tutor _Topologie I_, Winter term 2023/24
+- Tutor _Mathematik für Physiker IV_, Summer term 2023
+- Tutor _Mathematik I (Lehramt Sekundarstufe)_, Winter term 2022/23
+- Tutor _Lineare Algebra und Analytische Geometrie II_, Summer term 2022
+- Tutor _Lineare Algebra und Analytische Geometrie I_, Winter term 2021/22
