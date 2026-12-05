@@ -174,7 +174,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - [_Subfactors and Applications_](https://publications.mfo.de/handle/mfo/4375), Mathematisches Forschungsinstitut Oberwolfach, July 2025
 - [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025
 - [Opening conference of the collaborative research center _Higher Structures, Moduli Spaces and Integrability_](https://www.conferences.uni-hamburg.de/event/580/), University of Hamburg, October 2024
-- [_Category Theory Octoberfest 2022_](https://richardblute.ca/octoberfest-2022/), remote, October 2022
+- [_Category Theory Octoberfest 2022_](https://richardblute.ca/octoberfest-2022/), online, October 2022
 
 <br>
 
