@@ -170,3 +170,14 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - Tutor _Mathematik I (Lehramt Sekundarstufe)_ (taught by [Paul Wedrich](https://paul.wedrich.at)), winter term 2022/23
 - Tutor _Lineare Algebra und Analytische Geometrie II_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), summer term 2022
 - Tutor _Lineare Algebra und Analytische Geometrie I_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), winter term 2021/22
+
+<br>
+
+<h5 id="teaching"><span class="font-weight-bold">Outreach</span></h5>
+<hr>
+- Unsigned popular science article, *In drei Dimensionen sieht man mehr*, featuring Christoph Schweigert and discussing the paper \textit{Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories}, published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
+- Runner-Up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: *How to
+Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*
+- Co-organized the [Náboj 2025](https://math.naboj.org/gb/en/) mathematics competition in Hamburg
+
+<br>
