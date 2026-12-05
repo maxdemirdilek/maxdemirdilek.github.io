@@ -163,7 +163,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5 id="teaching"><span class="font-weight-bold">Teaching</span></h5>
 <hr>
 
-- Substitute lecturer for _Lineare Algebra und Analytische Geometrie I_, winter term 2025/26
+- Occasional substitute lecturer for _Lineare Algebra und Analytische Geometrie I_, winter term 2025/26
 - Oral exam invigilator for the master's courses _Hopf algebras, quantum groups and topological field theory_ (with [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), _Nichols Algebras and Tensor Categories_ (with [Simon Lentner](http://simon.lentner.net)), and _Advanced Algebra_ (with [Patrick Kinnear](https://patrickkinnear.github.io) and [Chris Raymond](http://chris-raymond.com/index.html))
 - Tutor _Topologie I_ (taught by [Birgit Richter](https://mathematics.hamburg/home/richter/)), winter term 2023/24
 - Tutor _Mathematik für Physiker IV_ (taught by [Ralf Holtkamp](https://www.math.uni-hamburg.de/home/holtkamp/)), summer term 2023
@@ -176,7 +176,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5 id="outreach"><span class="font-weight-bold">Outreach</span></h5>
 <hr>
 
-- Unsigned popular science article, *In drei Dimensionen sieht man mehr*, featuring Christoph Schweigert and discussing the paper *Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*, published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
+- Unsigned popular science article, *In drei Dimensionen sieht man mehr*, featuring [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/) and discussing the paper *Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories*, published in the University of Hamburg's [2025 Annual Report](https://www.uni-hamburg.de/uhh/profil/fakten/jahresberichte/jb-2025.pdf).
 - Runner-up, Science Slam at [Sternstunden Festival](https://sternstundenfestival.de), Sternwarte Bergedorf, talk title: [*How to
 Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*](https://www.science-slam.com/slammer/max-demirdilek/)
 - Co-organized the [Náboj 2025](https://math.naboj.org/gb/en/) mathematics competition in Hamburg
