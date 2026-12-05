@@ -188,6 +188,6 @@ Untangle a Tangled Heart (Wie man ein verknotetes Herz entknotet)*](https://www.
 
 - In 2025 I was awarded a one-year membership in the [*Deutsche Mathematiker-Vereinigung*](https://de.wikipedia.org/wiki/Deutsche_Mathematiker-Vereinigung) for graduating with distinction in mathematics
 - My first paper *Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories* won the best paper award 2026 of the Cluster of Excellence [*Quantum Universe*](https://gepris.dfg.de/project/390833306/?lang=en)
-- During my master's studies, I was awarded scholarships from both the *Studienstiftung des deutschen Volkes* and the *Deutschlandstipendium*
+- During my master's studies, I was awarded scholarships from both the [*Studienstiftung des deutschen Volkes*](https://de.wikipedia.org/wiki/Studienstiftung_des_deutschen_Volkes) and the [*Deutschlandstipendium*](https://de.wikipedia.org/wiki/Deutschlandstipendium)
 
 <br>
