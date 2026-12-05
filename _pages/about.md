@@ -153,14 +153,14 @@ My mathematical research interests are in algebra, quantum topology, and higher 
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_
 - Conference [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025\
   _Surface Diagrams for Frobenius Algebras and Frobenius--Schur Indicators in Grothendieck--Verdier Categories_. [Slides](https://www.cl.cam.ac.uk/events/syco/13/static/slides/demirdilek.pdf).
-- [Atlantic Category Theory Seminar](https://ckrulewski.notion.site/Past-ATCAT-Schedules-2a91d9b184b980f9af14c70030c59fa2), Dalhousie University, February 2025\
+- [Atlantic Category Theory Seminar](https://ckrulewski.notion.site/Past-ATCAT-Schedules-2a91d9b184b980f9af14c70030c59fa2), Dalhousie University, remote, February 2025\
   _Surface Diagrams for Grothendieck--Verdier Categories_
 - [Algebra Seminar](https://www.abdn.ac.uk/ncs/departments/mathematics/seminars-and-events/), University of Aberdeen, December 2024\
   _Surface Diagrams for Grothendieck--Verdier Categories_
 
 <br>
 
-<h5><span class="font-weight-bold">Conferences attended</span></h5>
+<h5 id="travel"><span class="font-weight-bold">Conferences attended</span></h5>
 <hr>
 
 - [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026
@@ -175,6 +175,14 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 - [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025
 - [Opening conference of the collaborative research center _Higher Structures, Moduli Spaces and Integrability_](https://www.conferences.uni-hamburg.de/event/580/), Hamburg, October 2024
 - [_Category Theory Octoberfest 2022_](https://richardblute.ca/octoberfest-2022/), remote, October 2022
+
+<br>
+
+<h5 id="research_visits"><span class="font-weight-bold">Research visits</span></h5>
+<hr>
+
+- One-week invited visit with [Lukas Woike](https://lukas-woike.github.io/Lukas-Woike.io/), University of Burgundy Europe, Dijon, November 2025
+- One-week invited visit with [Ehud Meir](https://ehudmeir.com) and [Simona Paoli](https://sites.google.com/view/simona-paoli-webpage), University of Aberdeen, December 2024
 
 <br>
 
