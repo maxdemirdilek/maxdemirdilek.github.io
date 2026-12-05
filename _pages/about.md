@@ -163,6 +163,18 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 <h5><span class="font-weight-bold">Attended conferences</span></h5>
 <hr>
 
+- [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026
+- [_Algebra and Geometry meets Quantum Fields and Strings_](https://www.conferences.uni-hamburg.de/event/708/), Universität Hamburg, August 2026
+- _Future directions in tensor categories_(https://math-events.uni-bonn.de/event/838/), Universität Bonn, August 2026
+- [_Coideal Subalgebras and Module Categories_](https://cosums.gitlab.io), TU Dresden, August 2026
+- [_Higher Structures from Symmetries in Quantum Field Theory_](https://ems.press/journals/owr/articles/14299913), Oberwolfach, March 2026
+- [_Lasagna skein modules_](https://sites.google.com/view/stoat-workshop/home), Scottish Talbot On Algebra and Topology (STOAT), Crianlarich, January 2026
+- [_CFT: Algebraic, Topological and Probabilistic Approaches in Conformal Field Theory_](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/cft-algebraic-topological-and-probabilistic-approaches-correlators-conformal-field-theory), Institut Pascal, Paris-Saclay University, October 2025
+- [_Higher Structures: Recent developments and applications_](https://www.math.uni-hamburg.de/home/dyckerhoff/HigherStructuresWorkshop2025/), Hamburg, September 2025
+- [_Subfactors and Applications_](https://publications.mfo.de/handle/mfo/4375), Oberwolfach, July 2025
+- [_Thirteenth Symposium on Compositional Structures_](https://www.cl.cam.ac.uk/events/syco/13/), University College London, April 2025
+- [Opening conference of the collaborative research center _Higher Structures, Moduli Spaces and Integrability_](https://www.conferences.uni-hamburg.de/event/580/), Hamburg, October 2024
+- [_Category Theory Octoberfest 2022_](https://richardblute.ca/octoberfest-2022/), remote, October 2022
 
 <br>
 
