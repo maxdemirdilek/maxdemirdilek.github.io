@@ -160,7 +160,7 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 <br>
 
-<h5><span class="font-weight-bold">Attended conferences</span></h5>
+<h5><span class="font-weight-bold">Conferences attended</span></h5>
 <hr>
 
 - [_Braiding new ground: Vertex algebras meet the Yang-Baxter Equation_](https://vanantwerpen.github.io/BraidingNewGround/), Maynooth University, September 2026
