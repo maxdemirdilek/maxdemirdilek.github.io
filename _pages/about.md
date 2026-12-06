@@ -75,7 +75,16 @@ _styles: |
         arXiv:
       </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
-        <a href="https://arxiv.org/a/demirdilek_m_1.html">Demirdilek</a>
+        <a href="https://arxiv.org/a/demirdilek_m_1.html">Max Demirdilek</a>
+      </td>
+    </tr>
+    <tr>
+    <th scope="row" class="text-muted fw-normal"
+          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
+        Google Scholar:
+      </th>
+      <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
+        <a href="https://scholar.google.de/citations?user=MORZwNAAAAAJ&hl=de&oi=ao">Max Demirdilek</a>
       </td>
     </tr>
   </tbody>
