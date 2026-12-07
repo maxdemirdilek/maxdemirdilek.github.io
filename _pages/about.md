@@ -48,7 +48,7 @@ _styles: |
       </td>
     </tr>
     <tr>
-    <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
+    <td style="border: 0; padding: 0.5rem 0 1rem 1.5rem;">
         max (at) demirdilek (dot) uni-hamburg.de
       </td>
     </tr>
