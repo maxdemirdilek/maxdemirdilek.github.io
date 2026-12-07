@@ -26,6 +26,7 @@ _styles: |
 
   .post article a:hover {
     border-bottom-style: solid;
+    text-decoration: none;
   }
 
   .post article a em {
