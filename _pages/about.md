@@ -40,10 +40,6 @@ _styles: |
 <table class="table table-borderless w-auto no-table-hover" style="border-collapse: collapse;">
   <tbody>
     <tr>
-      <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.5rem 1.25rem 0; font-weight: normal;">
-        Address:
-      </th>
       <td style="border: 0; padding: 0.5rem 0 1.25rem 1.5rem;">
         Universität Hamburg<br>
         Fachbereich Mathematik<br>
@@ -52,37 +48,21 @@ _styles: |
       </td>
     </tr>
     <tr>
-      <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
-        Email:
-      </th>
-      <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
+    <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
         max (at) demirdilek (dot) uni-hamburg.de
       </td>
     </tr>
         <tr>
-      <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
-        ORCID:
-      </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
         <a href="https://orcid.org/0009-0002-5916-0079">0009-0002-5916-0079</a>
       </td>
     </tr>
     <tr>
-      <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
-        arXiv:
-      </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
         <a href="https://arxiv.org/a/demirdilek_m_1.html">Max Demirdilek</a>
       </td>
     </tr>
     <tr>
-    <th scope="row" class="text-muted fw-normal"
-          style="border: 0; border-right: 1px solid var(--global-divider-color); padding: 0.5rem 1.25rem 0.5rem 0; font-weight: normal;">
-        Google Scholar:
-      </th>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
         <a href="https://scholar.google.de/citations?user=MORZwNAAAAAJ&hl=de&oi=ao">Max Demirdilek</a>
       </td>
