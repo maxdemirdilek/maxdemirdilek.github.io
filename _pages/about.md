@@ -40,7 +40,7 @@ _styles: |
 <table class="table table-borderless w-auto no-table-hover" style="border-collapse: collapse;">
   <tbody>
     <tr>
-      <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
+      <td style="border: 0; padding: 0.5rem 0 0.4rem 1.5rem;">
         Universität Hamburg<br>
         Fachbereich Mathematik<br>
         Bundesstraße 55<br>
