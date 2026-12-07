@@ -55,7 +55,7 @@ _styles: |
     </tr>
         <tr>
       <td style="border: 0; padding: 0.5rem 0 0.5rem 1.5rem;">
-        <a href="https://orcid.org/0009-0002-5916-0079">ORCID</a>&nbsp;&nbsp;&nbsp; <a href="https://arxiv.org/a/demirdilek_m_1.html">arXiv</a>&nbsp;&nbsp;&nbsp; <a href="https://scholar.google.de/citations?user=MORZwNAAAAAJ&hl=de&oi=ao">Google Scholar</a> 
+        <a href="https://orcid.org/0009-0002-5916-0079">ORCID</a>&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://arxiv.org/a/demirdilek_m_1.html">arXiv</a>&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://scholar.google.de/citations?user=MORZwNAAAAAJ&hl=de&oi=ao">Google Scholar</a> 
       </td>
     </tr>
   <tr>
