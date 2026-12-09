@@ -176,11 +176,11 @@ My mathematical research interests are in algebra, quantum topology, and higher 
 
 - Occasional substitute lecturer for _Lineare Algebra und Analytische Geometrie I_, winter term 2025/26
 - Oral exam invigilator for the master's courses _Hopf algebras, quantum groups and topological field theory_ (with [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), _Nichols Algebras and Tensor Categories_ (with [Simon Lentner](http://simon.lentner.net)), and _Advanced Algebra_ (with [Patrick Kinnear](https://patrickkinnear.github.io) and [Chris Raymond](http://chris-raymond.com/index.html))
-- Tutor _Topologie I_ (taught by [Birgit Richter](https://mathematics.hamburg/home/richter/)), winter term 2023/24
-- Tutor _Mathematik für Physiker IV_ (taught by [Ralf Holtkamp](https://www.math.uni-hamburg.de/home/holtkamp/)), summer term 2023
-- Tutor _Mathematik I -- Lehramt Sekundarstufe_ (taught by [Paul Wedrich](https://paul.wedrich.at)), winter term 2022/23
-- Tutor _Lineare Algebra und Analytische Geometrie II_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), summer term 2022
-- Tutor _Lineare Algebra und Analytische Geometrie I_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), winter term 2021/22
+- Tutor for _Topologie I_ (taught by [Birgit Richter](https://mathematics.hamburg/home/richter/)), winter term 2023/24
+- Tutor for _Mathematik für Physiker IV_ (taught by [Ralf Holtkamp](https://www.math.uni-hamburg.de/home/holtkamp/)), summer term 2023
+- Tutor for _Mathematik I -- Lehramt Sekundarstufe_ (taught by [Paul Wedrich](https://paul.wedrich.at)), winter term 2022/23
+- Tutor for _Lineare Algebra und Analytische Geometrie II_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), summer term 2022
+- Tutor for _Lineare Algebra und Analytische Geometrie I_ (taught by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/)), winter term 2021/22
 
 <br>
 
