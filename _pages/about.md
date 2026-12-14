@@ -75,7 +75,7 @@ I am a third-year PhD student in mathematics at the University of Hamburg, super
 
 My mathematical research interests are in algebra, quantum topology, and higher category theory.
 
-Besides mathematics, I enjoy making music, running long distances, making desserts, and learning about medicine and biochemistry. Here are life-size 3D-printed models of the [first cervical vertebra (atlas)](/images/atlas.jpg) and the [eleventh thoracic vertebra](/images/eleventh_thoracic_vertebra.jpg).
+Besides mathematics, I enjoy making music, running long distances, making desserts, and learning about medicine and biochemistry. Here are life-size 3D-printed models of the [first cervical vertebra (atlas)](/assets/img/atlas.jpg) and the [eleventh thoracic vertebra](/assets/img/eleventh_thoracic_vertebra.jpg).
 
 <br>
 
