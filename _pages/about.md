@@ -73,9 +73,11 @@ _styles: |
 
 I am a third-year PhD student in mathematics at the University of Hamburg, supervised by [Christoph Schweigert](https://www.math.uni-hamburg.de/home/schweigert/) and part of the [Collaborative Research Centre 1624](https://www.sfb1624.uni-hamburg.de/).
 
-My mathematical research interests are in algebra, quantum topology, and higher category theory. Grothendieck—Verdier categories have been a central topic of my research. They [arise](https://link.springer.com/article/10.1007/s00029-025-01032-x) from representations of symmetries in two-dimensional conformal field theories. Recently, rigid Grothendieck—Verdier categories have also been [used](https://arxiv.org/abs/2605.12740) to study DNA secondary structures.
+My mathematical research interests are in algebra, quantum topology, and higher category theory. 
 
-Besides mathematics, I enjoy making music, running long distances, making desserts, and learning about medicine and biochemistry. Here are life-size 3D-printed models of the [first cervical vertebra (atlas)](/assets/img/atlas.jpg) and the [eleventh thoracic vertebra](/assets/img/eleventh_thoracic_vertebra.jpg).
+Grothendieck—Verdier categories have been a central topic of my research. They [arise](https://link.springer.com/article/10.1007/s00029-025-01032-x) from representations of symmetries in two-dimensional conformal field theories. Recently, rigid Grothendieck—Verdier categories have also been [used](https://arxiv.org/abs/2605.12740) to study DNA secondary structures.
+
+Besides mathematics, I enjoy making music, running long distances, making desserts, and learning about biochemistry and medicine. Here are life-size 3D-printed models of the [first cervical vertebra (atlas)](/assets/img/atlas.jpg) and the [eleventh thoracic vertebra](/assets/img/eleventh_thoracic_vertebra.jpg).
 
 <br>
 
