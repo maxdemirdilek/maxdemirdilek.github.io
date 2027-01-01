@@ -155,14 +155,17 @@
       {% endif %}
       {% assign has_link = false %}
       {% if entry.doi %}
-        {% assign doi_url = entry.doi %}
-        {% unless entry.doi contains '://' %}
-          {% assign doi_url = entry.doi | prepend: 'https://doi.org/' %}
-        {% endunless %}
-        {% assign doi_label = entry.doi | remove_first: 'https://doi.org/' | remove_first: 'http://dx.doi.org/' %}
-        <a href="{{ doi_url }}">doi:{{ doi_label }}</a>
-        {% assign has_link = true %}
-      {% endif %}
+  {% assign doi_url = entry.doi %}
+  {% unless entry.doi contains '://' %}
+    {% assign doi_url = entry.doi | prepend: 'https://doi.org/' %}
+  {% endunless %}
+  {% if entry.doi_link %}
+    {% assign doi_url = entry.doi_link %}
+  {% endif %}
+  {% assign doi_label = entry.doi | remove_first: 'https://doi.org/' | remove_first: 'http://dx.doi.org/' %}
+  <a href="{{ doi_url }}">doi:{{ doi_label }}</a>
+  {% assign has_link = true %}
+{% endif %}
       {% if entry.arxiv %}
         {% if has_link %} | {% endif %}
         <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
